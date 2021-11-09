@@ -4,4 +4,4 @@ Welcome to the page of A W E S O M E N E S S!
 
 [profile on scratch](https://scratch.mit.edu/users/EliTheFox17/)
  
-i use beepbox for scratch xd here's a download to beepbox offline [beepbox offline download](beepbox offline link)
+i use beepbox for scratch xd here's a download to beepbox offline [beepbox offline download](beepbox_offline.html)
